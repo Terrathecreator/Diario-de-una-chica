@@ -1,41 +1,17 @@
-# Prerequisites
-*.d
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Diario de una chica cualquiera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>¡Hola mundo!</h1>
+  <p>Estoy aprendiendo a hacer páginas web 🚀</p>
+  
+  <button onclick="saludar()">Haz clic aquí</button>
 
-# Compiled Object files
-*.slo
-*.lo
-*.o
-*.obj
+  <script src="script.js"></script>
+</body>
+</html>
 
-# Precompiled Headers
-*.gch
-*.pch
-
-# Linker files
-*.ilk
-
-# Debugger Files
-*.pdb
-
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
-
-# Fortran module files
-*.mod
-*.smod
-
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
-
-# debug information files
-*.dwo
